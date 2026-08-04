@@ -2,7 +2,7 @@
 
 This repository is a cleaned portfolio version of a machine-learning workflow for neutrino arrival-direction reconstruction using simulated ANITA-III event data.
 
-The code was developed for a research workflow that used timing-map inputs and signal-to-noise ratio features to predict incoming particle direction. The broader project is ongoing, so the project data, trained CNN model, model checkpoints, and latest performance outputs are **not** included in this public repository.
+The code was developed for a research workflow that used timing-map inputs and signal-to-noise ratio features to predict incoming particle direction. The broader project is ongoing, so the raw project data, trained model weights, checkpoints, and latest saved evaluation outputs are **not** included in this public repository.
 
 This work was developed and trained using GPU resources on the Ohio Supercomputer Center (OSC). This repo is not intended to be a fully reproducible public research package.
 
@@ -190,6 +190,8 @@ The evaluation scripts load trained models, predict directions on test data, con
 The angular error is calculated from the wrapped `phi` error and the `theta` error. In plain terms, the workflow compares the predicted and true heading, wraps the heading difference correctly across the $0^\circ / 360^\circ$ boundary, compares the predicted and true elevation, then combines the two errors into an approximate total angular error in degrees.
 
 Current evaluation outputs are not included.
+
+Using this CNN implementation, the evaluated workflow achieved an approximate angular error below $0.13^\circ$ across the full test set, with 98% of events below $0.10^\circ$.
 
 ---
 
