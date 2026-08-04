@@ -187,7 +187,7 @@ The SLURM script in this repository shows the intended HPC training setup, with 
 
 The evaluation scripts load trained models, predict directions on test data, convert encoded outputs back into physical angles, and calculate approximate angular error.
 
-The angular error is calculated from the wrapped `phi` error and the `theta` error. In plain terms, the workflow compares the predicted and true heading, wraps the heading difference correctly across the `0^\circ / 360^\circ` boundary, compares the predicted and true elevation, then combines the two errors into an approximate total angular error in degrees.
+The angular error is calculated from the wrapped `phi` error and the `theta` error. In plain terms, the workflow compares the predicted and true heading, wraps the heading difference correctly across the $0^\circ / 360^\circ$ boundary, compares the predicted and true elevation, then combines the two errors into an approximate total angular error in degrees.
 
 Current evaluation outputs are not included.
 
