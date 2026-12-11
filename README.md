@@ -191,7 +191,7 @@ The angular error is calculated from the wrapped `phi` error and the `theta` err
 
 Current evaluation outputs are not included.
 
-Using this CNN implementation, the evaluated workflow achieved an absolute angular error below $0.13^\circ$ across the full test set, with 98% of events below $0.10^\circ$.
+Using this CNN implementation, the evaluated workflow achieved sub-degree precision across the full test set.
 
 ---
 
